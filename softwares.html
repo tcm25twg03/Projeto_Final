@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>tcm25twg03</title>
+    <link rel="stylesheet" href="style_4.css">
+</head>
+
+<body>
+        <header class="header">
+            <nav>
+                <a href="A047345_JoanaAmbrosio.html">HOME</a>
+                <div class="dropdown">
+                    <a href="#3d" id="dropdown-button">3D</a>
+                    <div class="dropdown-content" id="dropdown-menu">
+                        <a href="modelacao.html">Modelação</a>
+                        <a href="animacao.html">Animação</a>
+                    </div>
+                </div>
+                <a href="softwares.html">SOFTWARES</a>
+                <a href="form.html">FORM</a>
+            </nav>
+        </header>
+
+<section>
+    <h1>Softwares hoje em dia de modelação e animação:</h1>
+    <hr>
+    <div id="softwares"></div>
+    
+    <ol>
+            <strong>Blender</strong>
+                <li><strong>Ano de lançamento:</strong> 1998</li>
+                <li><strong>Preço:</strong> Gratuito (Sim)</li>
+                <li>Software open-source para modelação, animação, simulação e renderização 3D.</li>
+                <li><a href="https://www.blender.org/" target="_blank">Site oficial</a></li>
+</ol>
+<ol>
+            <strong>Maya</strong>
+                <li><strong>Ano de lançamento:</strong> 1998</li>
+                <li><strong>Preço:</strong> De 1.700 USD/ano (Não)</li>
+                <li>Ferramenta profissional da Autodesk usada em filmes e jogos para animação e modelagem 3D.</li>
+                <li><a href="https://www.autodesk.com/products/maya/overview" target="_blank">Site oficial</a></li>
+</ol>
+<ol>
+            <strong>3ds Max</strong>
+                <li><strong>Ano de lançamento:</strong> 1990</li>
+                <li><strong>Preço:</strong> De 1.800 USD/ano (Não)</li>
+                <li>Software da Autodesk para modelação, animação e renderização, muito usado em arquitetura e jogos.</li>
+                <li><a href="https://www.autodesk.com/products/3ds-max/overview" target="_blank">Site oficial</a></li>
+</ol>
+<ol>
+            <strong>ZBrush</strong>
+                <li><strong>Ano de lançamento:</strong> 1999</li>
+                <li><strong>Preço:</strong> 895 USD (Não)</li>
+                <li>Ferramenta de escultura digital usada para modelagem de personagens e detalhamento 3D avançado.</li>
+                <li><a href="https://pixologic.com/zbrush/" target="_blank">Site oficial</a></li>
+    </ol>
+
+    <strong>Vê a versão XML!</strong>
+    <a href="softwares3D.xml" download="softwares3D.xml">download</a>
+</section>
+        
+      <footer class="footer">
+            <p>Joana Ambrósio . TCM . UMAIA . 2025/2026</p>
+        </footer>
+
+<script>
+    const dropdownButton = document.getElementById('dropdown-button');
+    const dropdownMenu = document.getElementById('dropdown-menu');
+
+    dropdownMenu.style.display = 'none';
+
+    dropdownButton.addEventListener('click', function(event) {
+        event.preventDefault();
+        if (dropdownMenu.style.display === 'none') {
+            dropdownMenu.style.display = 'block';
+        } else {
+            dropdownMenu.style.display = 'none';
+        }
+    });
+</script>
+
+</body>
+
+</html>

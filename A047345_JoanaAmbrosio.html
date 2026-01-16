@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>tcm25twg03</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="holy-grail-flexbox">
+
+        <header class="header">
+            <nav>
+                <a href="A047345_JoanaAmbrosio.html">HOME</a>
+                <div class="dropdown">
+                    <a href="#3d" id="dropdown-button">3D</a>
+                    <div class="dropdown-content" id="dropdown-menu">
+                        <a href="modelacao.html">Modelação</a>
+                        <a href="animacao.html">Animação</a>
+                    </div>
+                </div>
+                <a href="softwares.html">SOFTWARES</a>
+                <a href="form.html">FORM</a>
+            </nav>
+        </header>
+
+        <section class="left-sidebar">
+            <p>
+                Aqui vai estar presente, de forma geral, o que é o multimédia 3D, abordando conceitos como a modelação e
+                a animação 3D. O projeto tem como objetivo explicar estas áreas, apresentar alguns dos softwares mais
+                utilizados, como o ZBrush e outros, e mostrar exemplos visuais que ajudam a compreender a sua aplicação
+                em diferentes contextos.
+                Estas áreas são amplamente utilizadas em cinema, videojogos, publicidade e outras aplicações, sendo
+                essenciais para a comunicação visual e narrativa nos meios digitais.
+            </p>
+        </section>
+
+        <main class="main-content">
+            <h1>Introdução</h1>
+            <h2>O que é Multimédia?</h2>
+            <p>
+                A multimédia é a combinação de diferentes tipos de conteúdos digitais, como imagem, vídeo, som, animação
+                e interatividade. Está presente em muitas áreas da nossa vida, desde filmes, jogos e publicidade, até à
+                educação e arte digital.
+                Com o avanço da tecnologia, a multimédia tornou-se uma forma essencial de comunicar ideias e criar
+                experiências envolventes. Dentro deste universo, a modelação e a animação 3D assumem um papel cada vez
+                mais importante, permitindo criar objetos e personagens digitais realistas.
+            </p>
+
+            <hr>
+
+            <h2>Quando é que a Multimédia surgiu?</h2>
+            <p>
+                A multimédia, como conceito de combinar diferentes tipos de conteúdo digital, não surgiu de forma
+                repentina, mas evoluiu ao longo do tempo. Mas pode-se dizer que a sua primeira aparência foi entre os
+                anos 60 e 70.
+            </p>
+
+            <hr>
+
+            <h2>Qual é a importância da Multimédia?</h2>
+            <p>
+                A multimédia tornou-se essencial para comunicar ideias, entreter e educar. Combinando diferentes formas
+                de conteúdo, é possível criar histórias mais ricas, experiências mais imersivas e projetos mais
+                criativos.
+            </p>
+        </main>
+
+        <aside class="right-sidebar"></aside>
+
+        <footer class="footer">
+            <p>Joana Ambrósio . TCM . UMAIA . 2025/2026</p>
+        </footer>
+
+    </div>
+
+<script>
+    const dropdownButton = document.getElementById('dropdown-button');
+    const dropdownMenu = document.getElementById('dropdown-menu');
+
+    dropdownMenu.style.display = 'none';
+
+    dropdownButton.addEventListener('click', function(event) {
+        event.preventDefault();
+        if (dropdownMenu.style.display === 'none') {
+            dropdownMenu.style.display = 'block';
+        } else {
+            dropdownMenu.style.display = 'none';
+        }
+    });
+</script>
+
+</body>
+
+</html>

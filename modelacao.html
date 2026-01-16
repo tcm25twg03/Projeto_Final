@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>tcm25twg03</title>
+    <link rel="stylesheet" href="style_2.css">
+</head>
+
+<body>
+
+    <div class="holy-grail-flexbox">
+
+        <header class="header">
+            <nav>
+                <a href="A047345_JoanaAmbrosio.html">HOME</a>
+                <div class="dropdown">
+                    <a href="#3d" id="dropdown-button">3D</a>
+                    <div class="dropdown-content" id="dropdown-menu">
+                        <a href="modelacao.html">Modelação</a>
+                        <a href="animacao.html">Animação</a>
+                    </div>
+                </div>
+                <a href="softwares.html">SOFTWARES</a>
+                <a href="form.html">FORM</a>
+            </nav>
+        </header>
+
+        <aside class="left-sidebar"></aside>
+
+        <main class="main-content">
+            <h1>Modelação 3D:</h1>
+            <hr>
+            <p>
+                Um dos campos mais fascinantes da multimédia é a criação de conteúdos tridimensionais. A modelação 3D
+                permite transformar ideias em objetos e personagens digitais que podem interagir com o mundo virtual.
+                Consiste em criar modelos digitais usando softwares como Blender ou Maya, construídos a partir de malhas
+                de vértices, arestas e faces. Pode ser orgânica, para formas naturais, ou geométrica, para objetos
+                mecânicos e edifícios.
+                Depois de modelados, os objetos podem ser texturizados e iluminados, conferindo realismo às superfícies.
+                A modelação 3D é usada em jogos, animação, realidade virtual e design industrial, permitindo visualizar
+                e testar ideias antes da produção física.
+            </p>
+
+            <h3>Em que áreas a modelação 3D é utilizada?<h3>
+
+
+                    <table>
+                        <colgroup>
+                            <col style="background-color:rgb(179, 155, 200);">
+                            <col style="background-color:rgb(135, 106, 142);">
+                            <col style="background-color:rgb(94, 66, 101);">
+                        </colgroup>
+
+                        <thead>
+                            <tr>
+                                <th colspan="1">
+                                    ÁREA
+                                </th>
+                                <th colspan="1">
+                                    EXEMPLOS
+                                </th>
+                                <th colspan="1">
+                                    FINALIDADE
+                                </th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <ul>
+                                        <li>Videojogos</li>
+                                        <li>Cinema e Animação</li>
+                                        <li>Publicidade</li>
+                                    </ul>
+                                </td>
+
+                                <td>
+                                    <ul>
+                                        <li>Personagens e Cenários</li>
+                                        <li>Filmes e Efeitos Visuais</li>
+                                        <li>Produtos e Anúncios</li>
+                                    </ul>
+                                </td>
+
+                                <td>
+                                    <ul>
+                                        <li>Entretenimento</li>
+                                        <li>Produção Audiovisual</li>
+                                        <li>Marketing</li>
+                                    </ul>
+                                </td>
+
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">Concluído</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+
+        </main>
+
+        <aside class="right-sidebar"></aside>
+
+        <footer class="footer">
+            <p>Joana Ambrósio . TCM . UMAIA . 2025/2026</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const dropdownButton = document.getElementById('dropdown-button');
+        const dropdownMenu = document.getElementById('dropdown-menu');
+
+        dropdownMenu.style.display = 'none';
+
+        dropdownButton.addEventListener('click', function (event) {
+            event.preventDefault();
+            if (dropdownMenu.style.display === 'none') {
+                dropdownMenu.style.display = 'block';
+            } else {
+                dropdownMenu.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+
+</html>

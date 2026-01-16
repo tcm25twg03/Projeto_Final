@@ -1,0 +1,118 @@
+nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: grey;
+    min-width: 150px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+nav a:hover {
+    color: rgb(202, 164, 251);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.holy-grail-flexbox {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.holy-grail-flexbox>* {
+    width: 100%;
+    padding: 1rem;
+}
+
+.holy-grail-flexbox>.header {
+    background: black;
+}
+
+.holy-grail-flexbox>.main-content {
+    background: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.holy-grail-flexbox>.left-sidebar {
+    background: rgb(52, 52, 52);
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.holy-grail-flexbox>.right-sidebar {
+    width: 100%;
+    min-height: 200px;
+    aspect-ratio: 16 / 9;
+    background-image: url('img_multimedia.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.holy-grail-flexbox>.footer {
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .holy-grail-flexbox>.header {
+        order: -2;
+    }
+
+    .holy-grail-flexbox>.left-sidebar {
+        order: -1;
+    }
+
+    .holy-grail-flexbox>.main-content {
+        width: 50%;
+    }
+
+    .holy-grail-flexbox>.left-sidebar {
+        width: 25%;
+    }
+
+    .holy-grail-flexbox>.right-sidebar {
+        width: 25%;
+        height: auto;
+        background-image: url('img_multimedia.jpg');
+        background-repeat: no-repeat;
+        background-position: right center;
+        background-size: cover;
+    }
+}
+
+hr {
+    margin: 26px 0;
+}

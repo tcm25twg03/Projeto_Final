@@ -1,0 +1,130 @@
+nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: grey;
+    min-width: 150px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+nav a:hover {
+    color: rgb(202, 164, 251);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.holy-grail-flexbox {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.holy-grail-flexbox>* {
+    width: 100%;
+    padding: 1rem;
+}
+
+.holy-grail-flexbox>.header {
+    background: black;
+}
+
+.holy-grail-flexbox>.main-content {
+    background-image: url('2_main.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+}
+
+.holy-grail-flexbox>.left-sidebar {
+    display: none;
+}
+
+.holy-grail-flexbox>.right-sidebar {
+    padding: 0;
+    overflow: hidden;
+}
+
+.right-sidebar video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.holy-grail-flexbox>.footer {
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .holy-grail-flexbox {
+        align-items: stretch;
+    }
+
+    .holy-grail-flexbox>.header {
+        order: -2;
+    }
+
+    .holy-grail-flexbox>.left-sidebar {
+        order: -1;
+    }
+
+    .holy-grail-flexbox>.main-content {
+        width: 50%;
+    }
+
+    .holy-grail-flexbox>.left-sidebar {
+        display: none;
+    }
+
+    .holy-grail-flexbox>.right-sidebar {
+        width: 50%;
+        min-height: 78vh;
+    }
+}
+
+hr {
+    margin: 26px 0;
+}
+
+.text-overlay {
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 30px;
+    max-width: 600px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}

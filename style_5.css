@@ -1,0 +1,85 @@
+header {
+    background-color: black;
+    padding: 20px 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: grey;
+    min-width: 150px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+nav a:hover {
+    color: rgb(202, 164, 251);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    color: white;
+    background-image: url('tech_background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+section {
+    padding: 20px;
+}
+
+hr {
+    width: 60%;
+    margin-left: 0;
+}
+
+form ul {
+    list-style: circle;
+}
+
+form label {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}

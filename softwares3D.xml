@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<softwares3D>
+    <software>
+        <name>Blender</name>
+        <release>1998</release>
+        <description>Software open-source para modelação, animação, simulação e renderização 3D.</description>
+        <link>https://www.blender.org/</link>
+    </software>
+
+    <software>
+        <name>Maya</name>
+        <release>1998</release>
+        <cost>1.700</cost>
+        <description>Ferramenta profissional da Autodesk usada em filmes e jogos para animação e modelagem 3D.</description>
+        <link>https://www.autodesk.com/products/maya/overview</link>
+    </software>
+
+    <software>
+        <name>3ds Max</name>
+        <release>1990</release>
+        <cost>1.800</cost>
+        <description>Software da Autodesk para modelação, animação e renderização, muito usado em arquitetura e jogos.</description>
+        <link>https://www.autodesk.com/products/3ds-max/overview</link>
+    </software>
+</softwares3D>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>tcm25twg03</title>
+    <link rel="stylesheet" href="style_3.css">
+</head>
+
+<body>
+
+    <div class="holy-grail-flexbox">
+
+        <header class="header">
+            <nav>
+                <a href="A047345_JoanaAmbrosio.html">HOME</a>
+                <div class="dropdown">
+                    <a href="#3d" id="dropdown-button">3D</a>
+                    <div class="dropdown-content" id="dropdown-menu">
+                        <a href="modelacao.html">Modelação</a>
+                        <a href="animacao.html">Animação</a>
+                    </div>
+                </div>
+                <a href="softwares.html">SOFTWARES</a>
+                <a href="form.html">FORM</a>
+            </nav>
+        </header>
+
+        <aside class="left-sidebar"></aside>
+
+        <main class="main-content">
+            <div class="text-overlay">
+                <h1>Animação 3D:</h1>
+
+                <hr>
+
+                <p>
+                    A animação 3D é o processo de criar imagens em movimento no espaço tridimensional, transformando
+                    modelos digitais em personagens, objetos ou cenários que parecem reais ou estilizados. Este processo
+                    combina modelação 3D, texturização, iluminação e movimento, permitindo que os elementos digitais se
+                    movimentem e interajam de forma convincente.
+
+                    É amplamente utilizada em cinema, videojogos, publicidade, realidade virtual e simulações,
+                    oferecendo a capacidade de contar histórias, visualizar ideias complexas e criar experiências
+                    imersivas. A animação 3D permite aos criadores explorar a criatividade sem limitações físicas,
+                    simulando movimentos, gravidade e efeitos especiais que seriam difíceis ou impossíveis de reproduzir
+                    no mundo real.
+                </p>
+
+            </div>
+        </main>
+
+        <aside class="right-sidebar">
+            <video autoplay muted loop playsinline>
+                <source src="joana_video.mp4" type="video/mp4">
+                O teu browser não suporta vídeo.
+            </video>
+        </aside>
+
+        <footer class="footer">
+            <p>Joana Ambrósio . TCM . UMAIA . 2025/2026</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const dropdownButton = document.getElementById('dropdown-button');
+        const dropdownMenu = document.getElementById('dropdown-menu');
+
+        dropdownMenu.style.display = 'none';
+
+        dropdownButton.addEventListener('click', function (event) {
+            event.preventDefault();
+            if (dropdownMenu.style.display === 'none') {
+                dropdownMenu.style.display = 'block';
+            } else {
+                dropdownMenu.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+
+</html>

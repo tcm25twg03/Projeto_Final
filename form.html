@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>tcm25twg03</title>
+    <link rel="stylesheet" href="style_5.css">
+</head>
+
+<body>
+        <header class="header">
+            <nav>
+                <a href="A047345_JoanaAmbrosio.html">HOME</a>
+                <div class="dropdown">
+                    <a href="#3d" id="dropdown-button">3D</a>
+                    <div class="dropdown-content" id="dropdown-menu">
+                        <a href="modelacao.html">Modelação</a>
+                        <a href="animacao.html">Animação</a>
+                    </div>
+                </div>
+                <a href="softwares.html">SOFTWARES</a>
+                <a href="form.html">FORM</a>
+            </nav>
+        </header>
+
+    <section>
+        <h1>Avalia o projeto!</h1>
+
+        <hr>
+
+        <p>Aqui em baixo está presente um formulário onde podes deixar a tua avaliação e os teus comentários ou
+            sugestões. Obrigada.
+            </p>
+            <adress>
+            <em>O meu email:</em><strong>a047345@umaia.pt</strong>
+            </adress>
+
+        <form action="#" method="post">
+
+            <ul>
+                <li>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="user_name">
+                </li>
+
+                <li>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="user_email">
+                </li>
+
+                <li>
+                    <label for="evaluation">Avaliação:</label><br>
+                    <textarea id="evaluation" name="user_message"></textarea>
+                </li>
+
+                <li>
+                    <label for="msg">Sugestão:</label><br>
+                    <textarea id="msg" name="user_message"></textarea>
+                </li>
+
+                <li>
+                    <button name="submit" type="submit">Send it</button>
+                </li>
+            </ul>
+        </form>
+    </section>
+
+      <footer class="footer">
+            <p>Joana Ambrósio . TCM . UMAIA . 2025/2026</p>
+        </footer>
+
+<script>
+    const dropdownButton = document.getElementById('dropdown-button');
+    const dropdownMenu = document.getElementById('dropdown-menu');
+
+    dropdownMenu.style.display = 'none';
+
+    dropdownButton.addEventListener('click', function(event) {
+        event.preventDefault();
+        if (dropdownMenu.style.display === 'none') {
+            dropdownMenu.style.display = 'block';
+        } else {
+            dropdownMenu.style.display = 'none';
+        }
+    });
+</script>
+
+</body>
+
+</html>
